@@ -3,12 +3,12 @@
   "channel": "stable",
   "currentBaseline": "10.3.6",
   "version": "10.3.6",
-  "status": "no-release",
-  "installerUrl": null,
-  "installerFileName": null,
-  "sha256": null,
-  "sizeBytes": null,
-  "releaseNotes": "Goldora 在线更新中心已初始化。首次发布后将在此显示正式下载信息。",
-  "releaseNotesUrl": null,
-  "publishedAt": null
+  "status": "published",
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/v10.3.6/Goldora-Setup-V10.3.6-x64.exe",
+  "installerFileName": "Goldora-Setup-V10.3.6-x64.exe",
+  "sha256": "0d4cff951dae9862e3d69b4736939205d4a2e4f2e84e11c120d3a51871247bc0",
+  "sizeBytes": 177449959,
+  "releaseNotes": "Goldora V10.3.6 初始正式版本\r",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/v10.3.6",
+  "publishedAt": "2026-12-14T23:32:24Z"
 }
