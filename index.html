@@ -35,7 +35,7 @@ footer{margin-top:26px;font-size:12px;color:#8e829d}
 (async()=>{
   const $=id=>document.getElementById(id);
   try{
-    const r=await fetch('./latest.json',{cache:'no-store'});
+    const r=await fetch('./latest.json?v='+Date.now(),{cache:'no-store'});
     if(!r.ok) throw new Error('版本信息暂时无法读取。');
     const d=await r.json();
     $('version').textContent=d.status==='published'?'最新版本：V'+d.version:'当前基线：V'+(d.currentBaseline||'未知');
