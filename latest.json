@@ -1,0 +1,14 @@
+{
+  "product": "Goldora",
+  "channel": "stable",
+  "currentBaseline": "10.3.6",
+  "version": "10.3.6",
+  "status": "no-release",
+  "installerUrl": null,
+  "installerFileName": null,
+  "sha256": null,
+  "sizeBytes": null,
+  "releaseNotes": "Goldora 在线更新中心已初始化。首次发布后将在此显示正式下载信息。",
+  "releaseNotesUrl": null,
+  "publishedAt": null
+}
