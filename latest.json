@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "10.3.11",
+  "version": "10.3.24",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V10.3.11/Goldora-Setup-V10.3.11-x64.exe",
-  "installerFileName": "Goldora-Setup-V10.3.11-x64.exe",
-  "sha256": "68482c5e7c8dd9fe08d85790e62c9c7f3b13fde756b6cf3e8b0ad06e73753f03",
-  "sizeBytes": 177450555,
-  "releaseNotes": "在转发弹窗（“转发给”）里返回了空草稿绑定，触发了“无法核对当前草稿”的拦截；现已改为对转发弹窗及“转发消息”按钮直接放行，常规聊天输入框的中文拦截与回车翻译保持不变。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V10.3.11",
-  "publishedAt": "2026-12-15T02:34:56Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/v10.3.24/Goldora-Setup-V10.3.24-x64.exe",
+  "installerFileName": "Goldora-Setup-V10.3.24-x64.exe",
+  "sha256": "49c77b96550fb809421ea4ea82c3f3f28ce80ad782a034e76769dd4a5fedd481",
+  "sizeBytes": 180159360,
+  "releaseNotes": "新增内置通知音效：在「设置 → 提醒与性能 → 通知音选择」中新增 QQ特别关心 与 QQ消息 两款音效，支持下拉选择、试听以及新消息提醒使用。\r\n\r\n0%–300% 音量输出滑块：在「通知音选择」下方新增跨栏音量滑块（实时显示百分比，0% 静音、100% 原音、最高 300% 增益放大）。试听时立即按当前滑块音量播放；保存后，所有平台的新消息提醒及弹窗通知均通过 Web Audio GainNode 按设定增益输出。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/v10.3.24",
+  "publishedAt": "2026-12-15T16:08:52Z"
 }

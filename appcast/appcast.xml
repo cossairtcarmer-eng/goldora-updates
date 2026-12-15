@@ -1,16 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-  <channel>
-    <title>Goldora Stable Updates</title>
-    <link>https://github.com/cossairtcarmer-eng/goldora-updates</link>
-    <description>Goldora Windows stable release feed</description>
-    <item>
-      <title>Goldora V10.3.11</title>
-      <pubDate>Tue, 15 Dec 2026 02:34:56 +0000</pubDate>
-      <description>在转发弹窗（“转发给”）里返回了空草稿绑定，触发了“无法核对当前草稿”的拦截；现已改为对转发弹窗及“转发消息”按钮直接放行，常规聊天输入框的中文拦截与回车翻译保持不变。</description>
-      <sparkle:version>10.3.11</sparkle:version>
-      <sparkle:releaseNotesLink>https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V10.3.11</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V10.3.11/Goldora-Setup-V10.3.11-x64.exe" sparkle:version="10.3.11" length="177450555" type="application/octet-stream" />
-    </item>
-  </channel>
-</rss>
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Goldora Stable Updates</title><link>https://github.com/cossairtcarmer-eng/goldora-updates</link><description>Goldora Windows stable release feed</description><item><title>Goldora V10.3.24</title><pubDate>Tue, 15 Dec 2026 16:08:52 +0000</pubDate><description>新增内置通知音效：在「设置 → 提醒与性能 → 通知音选择」中新增 QQ特别关心 与 QQ消息 两款音效，支持下拉选择、试听以及新消息提醒使用。
+
+0%–300% 音量输出滑块：在「通知音选择」下方新增跨栏音量滑块（实时显示百分比，0% 静音、100% 原音、最高 300% 增益放大）。试听时立即按当前滑块音量播放；保存后，所有平台的新消息提醒及弹窗通知均通过 Web Audio GainNode 按设定增益输出。</description><sparkle:version>10.3.24</sparkle:version><sparkle:releaseNotesLink>https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/v10.3.24</sparkle:releaseNotesLink><enclosure url="https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/v10.3.24/Goldora-Setup-V10.3.24-x64.exe" sparkle:version="10.3.24" length="180159360" type="application/octet-stream" /></item></channel></rss>
