@@ -12,6 +12,7 @@ on:
     workflows: ["Publish Goldora release manifest"]
     types: [completed]
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
