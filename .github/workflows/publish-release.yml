@@ -1,9 +1,18 @@
 name: Publish Goldora release manifest
+
 on:
   release:
     types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag, for example V10.3.11"
+        required: true
+        type: string
+
 permissions:
   contents: write
+
 jobs:
   update-manifest:
     runs-on: ubuntu-latest
@@ -13,30 +22,43 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+
       - name: Download release EXE and calculate checksum
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.event.release.tag_name }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
         shell: bash
         run: |
           set -euo pipefail
-          if [[ ! "$TAG" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
-            echo "Release tag must use vMAJOR.MINOR.PATCH, for example v10.3.9"
+
+          if [[ "$TAG" =~ ^[vV]?([0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
+            VERSION="${BASH_REMATCH[1]}"
+          else
+            echo "Invalid release tag: $TAG"
+            echo "Use 10.3.11, v10.3.11, or V10.3.11."
             exit 1
           fi
-          VERSION="${BASH_REMATCH[1]}"
+
           ASSET="Goldora-Setup-V${VERSION}-x64.exe"
           mkdir -p release-assets
+
           gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "$ASSET" --dir release-assets
           test -s "release-assets/$ASSET"
+
           SHA256="$(sha256sum "release-assets/$ASSET" | awk '{print $1}')"
           SIZE="$(stat -c%s "release-assets/$ASSET")"
+
           RELEASE_JSON="$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG")"
           ASSET_URL="$(jq -r --arg name "$ASSET" '.assets[] | select(.name == $name) | .browser_download_url' <<< "$RELEASE_JSON")"
           RELEASE_URL="$(jq -r '.html_url' <<< "$RELEASE_JSON")"
           NOTES="$(jq -r '.body // ""' <<< "$RELEASE_JSON")"
           PUBLISHED_AT="$(jq -r '.published_at // .created_at' <<< "$RELEASE_JSON")"
-          test -n "$ASSET_URL"
+
+          if [[ -z "$ASSET_URL" || "$ASSET_URL" == "null" ]]; then
+            echo "Release asset not found: $ASSET"
+            exit 1
+          fi
+
           jq -n \
             --arg version "$VERSION" \
             --arg url "$ASSET_URL" \
@@ -47,21 +69,21 @@ jobs:
             --arg notesUrl "$RELEASE_URL" \
             --arg publishedAt "$PUBLISHED_AT" \
             '{product:"Goldora",channel:"stable",currentBaseline:"10.3.6",version:$version,status:"published",installerUrl:$url,installerFileName:$filename,sha256:$sha256,sizeBytes:$size,releaseNotes:$notes,releaseNotesUrl:$notesUrl,publishedAt:$publishedAt}' > latest.json
+
       - name: Update Appcast
-        env:
-          TAG: ${{ github.event.release.tag_name }}
         shell: bash
         run: |
           set -euo pipefail
-          VERSION="${TAG#v}"
           python3 - <<'PY'
           import json
           import os
           import xml.etree.ElementTree as ET
           from datetime import datetime
           from email.utils import format_datetime
+
           with open("latest.json", encoding="utf-8") as f:
               d = json.load(f)
+
           ns = "http://www.andymatuschak.org/xml-namespaces/sparkle"
           ET.register_namespace("sparkle", ns)
           root = ET.Element("rss", {"version": "2.0"})
@@ -69,6 +91,7 @@ jobs:
           ET.SubElement(channel, "title").text = "Goldora Stable Updates"
           ET.SubElement(channel, "link").text = "https://github.com/" + os.environ["GITHUB_REPOSITORY"]
           ET.SubElement(channel, "description").text = "Goldora Windows stable release feed"
+
           item = ET.SubElement(channel, "item")
           ET.SubElement(item, "title").text = "Goldora V" + d["version"]
           dt = datetime.fromisoformat(d["publishedAt"].replace("Z", "+00:00"))
@@ -82,12 +105,20 @@ jobs:
               "length": str(d["sizeBytes"]),
               "type": "application/octet-stream"
           })
+
           ET.ElementTree(root).write("appcast/appcast.xml", encoding="utf-8", xml_declaration=True)
           PY
+
       - name: Commit updated manifests
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add latest.json appcast/appcast.xml
-          git commit -m "Publish Goldora ${{ github.event.release.tag_name }} update manifest"
+          if git diff --cached --quiet; then
+            echo "Manifest files are already up to date."
+            exit 0
+          fi
+          git commit -m "Publish Goldora ${{ github.event.release.tag_name || inputs.tag }} update manifest"
           git push origin HEAD:main
