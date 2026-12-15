@@ -4,19 +4,15 @@ on:
     types: [published]
 permissions:
   contents: write
-  pages: write
-  id-token: write
 jobs:
   update-manifest:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout main
         uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - name: Download release EXE and calculate checksum
         env:
           GH_TOKEN: ${{ github.token }}
@@ -25,7 +21,7 @@ jobs:
         run: |
           set -euo pipefail
           if [[ ! "$TAG" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
-            echo "Release tag must use vMAJOR.MINOR.PATCH, for example v10.3.6"
+            echo "Release tag must use vMAJOR.MINOR.PATCH, for example v10.3.9"
             exit 1
           fi
           VERSION="${BASH_REMATCH[1]}"
@@ -51,12 +47,21 @@ jobs:
             --arg notesUrl "$RELEASE_URL" \
             --arg publishedAt "$PUBLISHED_AT" \
             '{product:"Goldora",channel:"stable",currentBaseline:"10.3.6",version:$version,status:"published",installerUrl:$url,installerFileName:$filename,sha256:$sha256,sizeBytes:$size,releaseNotes:$notes,releaseNotesUrl:$notesUrl,publishedAt:$publishedAt}' > latest.json
-          export VERSION ASSET_URL RELEASE_URL SIZE NOTES PUBLISHED_AT
+      - name: Update Appcast
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          VERSION="${TAG#v}"
           python3 - <<'PY'
+          import json
           import os
           import xml.etree.ElementTree as ET
           from datetime import datetime
           from email.utils import format_datetime
+          with open("latest.json", encoding="utf-8") as f:
+              d = json.load(f)
           ns = "http://www.andymatuschak.org/xml-namespaces/sparkle"
           ET.register_namespace("sparkle", ns)
           root = ET.Element("rss", {"version": "2.0"})
@@ -65,16 +70,16 @@ jobs:
           ET.SubElement(channel, "link").text = "https://github.com/" + os.environ["GITHUB_REPOSITORY"]
           ET.SubElement(channel, "description").text = "Goldora Windows stable release feed"
           item = ET.SubElement(channel, "item")
-          ET.SubElement(item, "title").text = "Goldora V" + os.environ["VERSION"]
-          dt = datetime.fromisoformat(os.environ["PUBLISHED_AT"].replace("Z", "+00:00"))
+          ET.SubElement(item, "title").text = "Goldora V" + d["version"]
+          dt = datetime.fromisoformat(d["publishedAt"].replace("Z", "+00:00"))
           ET.SubElement(item, "pubDate").text = format_datetime(dt)
-          ET.SubElement(item, "description").text = os.environ.get("NOTES", "")
-          ET.SubElement(item, "{" + ns + "}version").text = os.environ["VERSION"]
-          ET.SubElement(item, "{" + ns + "}releaseNotesLink").text = os.environ["RELEASE_URL"]
+          ET.SubElement(item, "description").text = d.get("releaseNotes", "")
+          ET.SubElement(item, "{" + ns + "}version").text = d["version"]
+          ET.SubElement(item, "{" + ns + "}releaseNotesLink").text = d["releaseNotesUrl"]
           ET.SubElement(item, "enclosure", {
-              "url": os.environ["ASSET_URL"],
-              "{" + ns + "}version": os.environ["VERSION"],
-              "length": os.environ["SIZE"],
+              "url": d["installerUrl"],
+              "{" + ns + "}version": d["version"],
+              "length": str(d["sizeBytes"]),
               "type": "application/octet-stream"
           })
           ET.ElementTree(root).write("appcast/appcast.xml", encoding="utf-8", xml_declaration=True)
@@ -84,18 +89,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add latest.json appcast/appcast.xml
-          if git diff --cached --quiet; then
-            echo "No manifest changes to commit."
-          else
-            git commit -m "Publish Goldora ${{ github.event.release.tag_name }} update manifest"
-            git push origin main
-          fi
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-      - name: Deploy Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          git commit -m "Publish Goldora ${{ github.event.release.tag_name }} update manifest"
+          git push origin HEAD:main
