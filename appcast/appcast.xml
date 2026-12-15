@@ -5,12 +5,12 @@
     <link>https://github.com/cossairtcarmer-eng/goldora-updates</link>
     <description>Goldora Windows stable release feed</description>
     <item>
-      <title>Goldora V10.3.8</title>
-      <pubDate>Tue, 15 Dec 2026 01:16:22 +0000</pubDate>
-      <description>新增两款经典 QQ 风格系统提示音。全局设置 → 通知音选择新增「QQ 普通消息(经典滴滴)」与「QQ 经典特别关心」两款内置提示音，均支持设置页直接试听。支持在系统通知、右下角聚合弹窗与 Signal 未读提醒中保存并生效。</description>
-      <sparkle:version>10.3.8</sparkle:version>
-      <sparkle:releaseNotesLink>https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/v10.3.8</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/v10.3.8/Goldora-Setup-V10.3.8-x64.exe" sparkle:version="10.3.8" length="177465166" type="application/octet-stream" />
+      <title>Goldora V10.3.11</title>
+      <pubDate>Tue, 15 Dec 2026 02:34:56 +0000</pubDate>
+      <description>在转发弹窗（“转发给”）里返回了空草稿绑定，触发了“无法核对当前草稿”的拦截；现已改为对转发弹窗及“转发消息”按钮直接放行，常规聊天输入框的中文拦截与回车翻译保持不变。</description>
+      <sparkle:version>10.3.11</sparkle:version>
+      <sparkle:releaseNotesLink>https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V10.3.11</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V10.3.11/Goldora-Setup-V10.3.11-x64.exe" sparkle:version="10.3.11" length="177450555" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
