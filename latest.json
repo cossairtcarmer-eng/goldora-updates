@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "10.3.6",
+  "version": "10.3.8",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/v10.3.6/Goldora-Setup-V10.3.6-x64.exe",
-  "installerFileName": "Goldora-Setup-V10.3.6-x64.exe",
-  "sha256": "0d4cff951dae9862e3d69b4736939205d4a2e4f2e84e11c120d3a51871247bc0",
-  "sizeBytes": 177449959,
-  "releaseNotes": "Goldora V10.3.6 初始正式版本\r",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/v10.3.6",
-  "publishedAt": "2026-12-14T23:32:24Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/v10.3.8/Goldora-Setup-V10.3.8-x64.exe",
+  "installerFileName": "Goldora-Setup-V10.3.8-x64.exe",
+  "sha256": "779a0f8ebabec1a24aba9ccd689a9b6e9123c3672833db080ba03da4923972d2",
+  "sizeBytes": 177465166,
+  "releaseNotes": "新增两款经典 QQ 风格系统提示音\n\n- 全局设置 → 通知音选择新增「QQ 普通消息(经典滴滴)」与「QQ 经典特别关心」两款内置提示音，均支持设置页直接试听。\n- 支持在系统通知、右下角聚合弹窗与 Signal 未读提醒中保存并生效。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/v10.3.8",
+  "publishedAt": "2026-12-15T01:16:22Z"
 }
