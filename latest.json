@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "10.3.24",
+  "version": "10.3.28",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/v10.3.24/Goldora-Setup-V10.3.24-x64.exe",
-  "installerFileName": "Goldora-Setup-V10.3.24-x64.exe",
-  "sha256": "49c77b96550fb809421ea4ea82c3f3f28ce80ad782a034e76769dd4a5fedd481",
-  "sizeBytes": 180159360,
-  "releaseNotes": "新增内置通知音效：在「设置 → 提醒与性能 → 通知音选择」中新增 QQ特别关心 与 QQ消息 两款音效，支持下拉选择、试听以及新消息提醒使用。\r\n\r\n0%–300% 音量输出滑块：在「通知音选择」下方新增跨栏音量滑块（实时显示百分比，0% 静音、100% 原音、最高 300% 增益放大）。试听时立即按当前滑块音量播放；保存后，所有平台的新消息提醒及弹窗通知均通过 Web Audio GainNode 按设定增益输出。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/v10.3.24",
-  "publishedAt": "2026-12-15T16:08:52Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V10.3.28/Goldora-Setup-V10.3.28-x64.exe",
+  "installerFileName": "Goldora-Setup-V10.3.28-x64.exe",
+  "sha256": "7f2482b241cb5d0195300f1cc708f0e5babadcf0ccf67b67c60134ea91be7e91",
+  "sizeBytes": 180160674,
+  "releaseNotes": "修复动态壁纸循环播放时偶现黑屏/消失的问题 ·修复动态壁纸双缓冲视频层缺少绝对定位导致第二层视频排布在视口外，从而在每次循环切换时画面消失、下一轮又恢复显示的问题。 ·优化动态壁纸容器背景与双视频无缝切换就绪校验，切换前确认下一帧已就绪且加载异常时自动回退重播，避免黑屏闪烁。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V10.3.28",
+  "publishedAt": "2026-12-16T00:02:55Z"
 }
