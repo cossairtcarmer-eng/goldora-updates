@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "10.3.28",
+  "version": "10.3.35",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V10.3.28/Goldora-Setup-V10.3.28-x64.exe",
-  "installerFileName": "Goldora-Setup-V10.3.28-x64.exe",
-  "sha256": "7f2482b241cb5d0195300f1cc708f0e5babadcf0ccf67b67c60134ea91be7e91",
-  "sizeBytes": 180160674,
-  "releaseNotes": "修复动态壁纸循环播放时偶现黑屏/消失的问题 ·修复动态壁纸双缓冲视频层缺少绝对定位导致第二层视频排布在视口外，从而在每次循环切换时画面消失、下一轮又恢复显示的问题。 ·优化动态壁纸容器背景与双视频无缝切换就绪校验，切换前确认下一帧已就绪且加载异常时自动回退重播，避免黑屏闪烁。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V10.3.28",
-  "publishedAt": "2026-12-16T00:02:55Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V10.3.35/Goldora-Setup-V10.3.35-x64.exe",
+  "installerFileName": "Goldora-Setup-V10.3.35-x64.exe",
+  "sha256": "268f78a69798f8e04b0f4e477dbb3b65f90fcf4400c9ced3d90ae6d715dffbf7",
+  "sizeBytes": 180164797,
+  "releaseNotes": " 本次更新·10.3.35 Goldora工作台10.3.35 优化切换账号标签时的加载过渡，消除透明背景闪烁 ·修复 WhatsApp 视频无法直接转文字的问题：增强 React 媒体缓存读取与自动静默抓取视频流（无需手动保存文件），抓取后自动关闭媒体查看器并将视频体积上限提升至25 MB。 ·修复 WhatsApp 等平台中我方发送消息的转文字卡片仍靠左显示的问题，改为全宽弹性容器强制右对齐，对方消息保持左对齐。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V10.3.35",
+  "publishedAt": "2026-12-16T04:39:37Z"
 }
