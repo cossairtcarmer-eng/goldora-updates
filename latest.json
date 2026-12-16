@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "10.3.35",
+  "version": "12.1.6",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V10.3.35/Goldora-Setup-V10.3.35-x64.exe",
-  "installerFileName": "Goldora-Setup-V10.3.35-x64.exe",
-  "sha256": "268f78a69798f8e04b0f4e477dbb3b65f90fcf4400c9ced3d90ae6d715dffbf7",
-  "sizeBytes": 180164797,
-  "releaseNotes": " 本次更新·10.3.35 Goldora工作台10.3.35 优化切换账号标签时的加载过渡，消除透明背景闪烁 ·修复 WhatsApp 视频无法直接转文字的问题：增强 React 媒体缓存读取与自动静默抓取视频流（无需手动保存文件），抓取后自动关闭媒体查看器并将视频体积上限提升至25 MB。 ·修复 WhatsApp 等平台中我方发送消息的转文字卡片仍靠左显示的问题，改为全宽弹性容器强制右对齐，对方消息保持左对齐。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V10.3.35",
-  "publishedAt": "2026-12-16T04:39:37Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.1.6/Goldora-Setup-V12.1.6-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.1.6-x64.exe",
+  "sha256": "d77960ca947c6dcef8c5ff0637ba7a05950acff330c85cbb32506d625b3507c0",
+  "sizeBytes": 181270646,
+  "releaseNotes": "V12.1.6 更新日志 ·修复本地翻译引擎(llama-server.exe)在旧版Windows VC++ 运行库环境下启动即闪退 (退出码 3221225477 /0xC0000005)的问题：内置微软官方最新版 VC++ 14.44 64 位运行库DLL，启动前自动部署到推理引擎目录，无需管理员权限或重启系统。 ·增强本地模型完整性校验（校验 GGUF 文件头与完整下载字节数，防止残缺文件导致崩溃），并新增 CPU 兼容模式自动回退(--no-mmap --no-repack --no-warmup -ngl 0)。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.1.6",
+  "publishedAt": "2026-12-16T17:29:25Z"
 }
