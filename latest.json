@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.1.37",
+  "version": "12.1.51",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.1.37/Goldora-Setup-V12.1.37-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.1.37-x64.exe",
-  "sha256": "0eccda7fbceae2263cf76a989851d7c6c5168cb38023f6fe6cffdd18821f6f30",
-  "sizeBytes": 176499196,
-  "releaseNotes": "休眠与后台进程优化 ·休眠网页窗口时先刷新本地存储以保留登录态，再强制停止加载并销毁WebContents 渲染进程(带 250ms兜底 destroy)，防止残留后台网页进程占用内存。 ·休眠 Signal/独立 Chrome窗口时同步等待子进程彻底退出，并拦截启动中的竞态任务，避免休眠后仍在后台继续拉起。 ·点击顶部「休眠」标签页不再自动唤醒后台进程，而是保持退出状态并展示休眠卡片，只有手动点击「重新打开」才重启该窗口。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.1.37",
-  "publishedAt": "2026-12-17T17:30:52Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.1.51/Goldora-Setup-V12.1.51-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.1.51-x64.exe",
+  "sha256": "28cd6b0c9dc0611b5d6dd3662eba08fac54c2bcdd823328ecc1c454e8fb7c253",
+  "sizeBytes": 176504762,
+  "releaseNotes": "",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.1.51",
+  "publishedAt": "2026-12-17T23:07:44Z"
 }
