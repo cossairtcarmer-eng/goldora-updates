@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.1.6",
+  "version": "12.1.31",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.1.6/Goldora-Setup-V12.1.6-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.1.6-x64.exe",
-  "sha256": "d77960ca947c6dcef8c5ff0637ba7a05950acff330c85cbb32506d625b3507c0",
-  "sizeBytes": 181270646,
-  "releaseNotes": "V12.1.6 更新日志 ·修复本地翻译引擎(llama-server.exe)在旧版Windows VC++ 运行库环境下启动即闪退 (退出码 3221225477 /0xC0000005)的问题：内置微软官方最新版 VC++ 14.44 64 位运行库DLL，启动前自动部署到推理引擎目录，无需管理员权限或重启系统。 ·增强本地模型完整性校验（校验 GGUF 文件头与完整下载字节数，防止残缺文件导致崩溃），并新增 CPU 兼容模式自动回退(--no-mmap --no-repack --no-warmup -ngl 0)。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.1.6",
-  "publishedAt": "2026-12-16T17:29:25Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.1.31/Goldora-Setup-V12.1.31-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.1.31-x64.exe",
+  "sha256": "99d22c9e1de802f1baee214333555fcf9b56023d41137526319913e76f941d4c",
+  "sizeBytes": 182697614,
+  "releaseNotes": "修复内容 · 扩展发送按钮标签识别规则，覆盖 Facebook / Messenger 中文「按 Enter 键发送/按回车键发送/点击发送」、繁体「按Enter 键傳送」、英文「Press enter to send」及多语言发送提示与 SVG title。 ·补充 Facebook 输入栏右侧发送按钮位置兜底识别（排除表情、点赞、附件、语音等控件），避免改版或换语言时漏拦。 ·点击发送按钮检测到中文时拦截原生点击事件并按当前设置触发发送翻译或禁止发送中文。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.1.31",
+  "publishedAt": "2026-12-17T04:32:01Z"
 }
