@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.1.31",
+  "version": "12.1.37",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.1.31/Goldora-Setup-V12.1.31-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.1.31-x64.exe",
-  "sha256": "99d22c9e1de802f1baee214333555fcf9b56023d41137526319913e76f941d4c",
-  "sizeBytes": 182697614,
-  "releaseNotes": "修复内容 · 扩展发送按钮标签识别规则，覆盖 Facebook / Messenger 中文「按 Enter 键发送/按回车键发送/点击发送」、繁体「按Enter 键傳送」、英文「Press enter to send」及多语言发送提示与 SVG title。 ·补充 Facebook 输入栏右侧发送按钮位置兜底识别（排除表情、点赞、附件、语音等控件），避免改版或换语言时漏拦。 ·点击发送按钮检测到中文时拦截原生点击事件并按当前设置触发发送翻译或禁止发送中文。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.1.31",
-  "publishedAt": "2026-12-17T04:32:01Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.1.37/Goldora-Setup-V12.1.37-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.1.37-x64.exe",
+  "sha256": "0eccda7fbceae2263cf76a989851d7c6c5168cb38023f6fe6cffdd18821f6f30",
+  "sizeBytes": 176499196,
+  "releaseNotes": "休眠与后台进程优化 ·休眠网页窗口时先刷新本地存储以保留登录态，再强制停止加载并销毁WebContents 渲染进程(带 250ms兜底 destroy)，防止残留后台网页进程占用内存。 ·休眠 Signal/独立 Chrome窗口时同步等待子进程彻底退出，并拦截启动中的竞态任务，避免休眠后仍在后台继续拉起。 ·点击顶部「休眠」标签页不再自动唤醒后台进程，而是保持退出状态并展示休眠卡片，只有手动点击「重新打开」才重启该窗口。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.1.37",
+  "publishedAt": "2026-12-17T17:30:52Z"
 }
