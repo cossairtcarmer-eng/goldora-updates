@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.1.65",
+  "version": "12.1.76",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.1.65/Goldora-Setup-V12.1.65-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.1.65-x64.exe",
-  "sha256": "055c0fd8a0b5607bf772f8ae311d00eaa48ecdfe19f067227bcb36e3c113fefa",
-  "sizeBytes": 176630250,
-  "releaseNotes": "页面语言改为下拉选择并默认跟随系统语言 ·在「网络与指纹->浏览器环境与地理位置」中将「页面语言」从手动输入框升级为下拉选择框（带下拉箭头，提供跟随系统、简体中文、繁体中文、美式/英式英语、日/韩/西/法/德/ 俄等常用语言，同时兼容保留已有自定义语言代码) ·修复网页窗口在未手动指定页面语言时默认发送英文 Accept-Language(en-US,en)导致中文设备上 WhatsApp Web 显示英文及「语言不同步」的问题；现默认跟随 Windows系统语言。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.1.65",
-  "publishedAt": "2026-12-18T17:36:17Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.1.76/Goldora-Setup-V12.1.76-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.1.76-x64.exe",
+  "sha256": "3831553ef9c5409b670055d3da37c6b7b8ff1a6168a699557f5f5b0c44fd7ad5",
+  "sizeBytes": 176643356,
+  "releaseNotes": "修复切换账号标签页时顶栏闪一下与画面抖动问题 ·修复切换账号标签页时，地址栏在统一顶栏折叠状态加载完成前短暂闪现一帧并导致网页视图上下跳动的问题。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.1.76",
+  "publishedAt": "2026-12-19T16:27:31Z"
 }
