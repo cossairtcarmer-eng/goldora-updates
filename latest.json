@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.2.11",
+  "version": "12.2.17",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.11/Goldora-Setup-V12.2.11-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.2.11-x64.exe",
-  "sha256": "3815e1bd5a9cf45461d0a9bc4d9774402ceb238fd98cdc7623c66173433653ce",
-  "sizeBytes": 198461427,
-  "releaseNotes": "截图翻译体验升级与更新说明同步\r\n• 同步 app/release-notes.json 版本号，修复点击「更新说明」提示版本不一致的问题。\r\n• 截图翻译支持源语言选择、源/目标语言一键互换、简/繁体中文离线 OCR 与中英双语同翻（保留中文原文、精准翻译英文）。\r\n• 预热截图覆盖层并优化首帧双帧合成确认，提升进入框选速度并消除偶发闪黑与任务栏闪烁。\r\n• 修复覆盖升级后残留 .Goldora-backup-* 备份目录的问题。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.11",
-  "publishedAt": "2026-12-20T03:17:03Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.17/Goldora-Setup-V12.2.17-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.2.17-x64.exe",
+  "sha256": "c3a0792ddf950adcc4537b276d3cbee23736bbd2040a6dd8f114a69098cde82e",
+  "sizeBytes": 198466335,
+  "releaseNotes": "彻底隔离聊天多图复制与图片编辑页原图复制，消除两者冲突\r\n• 修复 WhatsApp 主容器深色背景被误判为全屏模态遮罩，导致聊天窗口普通多图被拖入合图通道并错位叠图的问题：普通 <img>（无画布覆盖）一律直接交由 Electron 原生 copyImageAt 复制，彻底无叠图。\r\n• 保留 WhatsApp 图片编辑页（含贴纸/涂鸦/文字与顶部下载按钮）的右键「复制图片」功能，继续走原有原生下载原图通道导出带编辑效果的高清原图，两条路径完全隔离互不冲突。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.17",
+  "publishedAt": "2026-12-20T05:07:11Z"
 }
