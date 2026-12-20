@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.2.17",
+  "version": "12.2.21",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.17/Goldora-Setup-V12.2.17-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.2.17-x64.exe",
-  "sha256": "c3a0792ddf950adcc4537b276d3cbee23736bbd2040a6dd8f114a69098cde82e",
-  "sizeBytes": 198466335,
-  "releaseNotes": "彻底隔离聊天多图复制与图片编辑页原图复制，消除两者冲突\r\n• 修复 WhatsApp 主容器深色背景被误判为全屏模态遮罩，导致聊天窗口普通多图被拖入合图通道并错位叠图的问题：普通 <img>（无画布覆盖）一律直接交由 Electron 原生 copyImageAt 复制，彻底无叠图。\r\n• 保留 WhatsApp 图片编辑页（含贴纸/涂鸦/文字与顶部下载按钮）的右键「复制图片」功能，继续走原有原生下载原图通道导出带编辑效果的高清原图，两条路径完全隔离互不冲突。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.17",
-  "publishedAt": "2026-12-20T05:07:11Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.21/Goldora-Setup-V12.2.21-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.2.21-x64.exe",
+  "sha256": "f27cb25fbf9b7b1e6a15b96d1e12f44014313494989009dba9eefab11ec3192c",
+  "sizeBytes": 198471965,
+  "releaseNotes": "优化左侧导航栏与右侧工具栏在窗口化和最大化时的视觉一致性\r\n• 固定左侧导航栏的品牌徽标（48px）、平台图标按钮（44px / 图标 28px）及底部主页/添加/设置按钮（44px）尺寸与间距，窗口化与最大化时不再随屏幕宽高大幅缩放或撑爆边距。\r\n• 固定左右侧边栏宽度与右侧工具栏按钮高度（54px）和图标尺寸（22px），保持个性化宽度调节有效且在窗口化与最大化切换时比例协调统一。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.21",
+  "publishedAt": "2026-12-20T20:38:51Z"
 }
