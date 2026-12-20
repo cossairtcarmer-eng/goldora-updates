@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.1.76",
+  "version": "12.2.11",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.1.76/Goldora-Setup-V12.1.76-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.1.76-x64.exe",
-  "sha256": "3831553ef9c5409b670055d3da37c6b7b8ff1a6168a699557f5f5b0c44fd7ad5",
-  "sizeBytes": 176643356,
-  "releaseNotes": "修复切换账号标签页时顶栏闪一下与画面抖动问题 ·修复切换账号标签页时，地址栏在统一顶栏折叠状态加载完成前短暂闪现一帧并导致网页视图上下跳动的问题。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.1.76",
-  "publishedAt": "2026-12-19T16:27:31Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.11/Goldora-Setup-V12.2.11-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.2.11-x64.exe",
+  "sha256": "3815e1bd5a9cf45461d0a9bc4d9774402ceb238fd98cdc7623c66173433653ce",
+  "sizeBytes": 198461427,
+  "releaseNotes": "截图翻译体验升级与更新说明同步\r\n• 同步 app/release-notes.json 版本号，修复点击「更新说明」提示版本不一致的问题。\r\n• 截图翻译支持源语言选择、源/目标语言一键互换、简/繁体中文离线 OCR 与中英双语同翻（保留中文原文、精准翻译英文）。\r\n• 预热截图覆盖层并优化首帧双帧合成确认，提升进入框选速度并消除偶发闪黑与任务栏闪烁。\r\n• 修复覆盖升级后残留 .Goldora-backup-* 备份目录的问题。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.11",
+  "publishedAt": "2026-12-20T03:17:03Z"
 }
