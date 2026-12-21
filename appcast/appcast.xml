@@ -1,4 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Goldora Stable Updates</title><link>https://github.com/cossairtcarmer-eng/goldora-updates</link><description>Goldora Windows stable release feed</description><item><title>Goldora V12.2.21</title><pubDate>Sun, 20 Dec 2026 20:38:51 +0000</pubDate><description>优化左侧导航栏与右侧工具栏在窗口化和最大化时的视觉一致性
-• 固定左侧导航栏的品牌徽标（48px）、平台图标按钮（44px / 图标 28px）及底部主页/添加/设置按钮（44px）尺寸与间距，窗口化与最大化时不再随屏幕宽高大幅缩放或撑爆边距。
-• 固定左右侧边栏宽度与右侧工具栏按钮高度（54px）和图标尺寸（22px），保持个性化宽度调节有效且在窗口化与最大化切换时比例协调统一。</description><sparkle:version>12.2.21</sparkle:version><sparkle:releaseNotesLink>https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.21</sparkle:releaseNotesLink><enclosure url="https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.21/Goldora-Setup-V12.2.21-x64.exe" sparkle:version="12.2.21" length="198471965" type="application/octet-stream" /></item></channel></rss>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Goldora Stable Updates</title><link>https://github.com/cossairtcarmer-eng/goldora-updates</link><description>Goldora Windows stable release feed</description><item><title>Goldora V12.2.28</title><pubDate>Mon, 21 Dec 2026 15:51:46 +0000</pubDate><description>V12.2.28 AI 视觉截图翻译气泡分段与表情保留
+
+• 升级 AI 视觉截图翻译指令：要求完整保留所有 Emoji 表情、账号与数字，并按不同聊天气泡（对方消息、我的消息、时间戳、选项卡片）以空行分段，译文与原文逐段一一对应。
+
+• 增强 AI 截图返回结果的段落规范化：即便模型返回单换行，也自动整理为空行分段显示。
+
+• 顺带修复本地 OCR 英文后处理中 I do. 偶发粘连为 Ido. 的问题。</description><sparkle:version>12.2.28</sparkle:version><sparkle:releaseNotesLink>https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.28</sparkle:releaseNotesLink><enclosure url="https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.28/Goldora-Setup-V12.2.28-x64.exe" sparkle:version="12.2.28" length="198542160" type="application/octet-stream" /></item></channel></rss>
