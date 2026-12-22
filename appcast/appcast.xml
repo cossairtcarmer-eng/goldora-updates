@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Goldora Stable Updates</title><link>https://github.com/cossairtcarmer-eng/goldora-updates</link><description>Goldora Windows stable release feed</description><item><title>Goldora V12.2.28</title><pubDate>Mon, 21 Dec 2026 15:51:46 +0000</pubDate><description>V12.2.28 AI 视觉截图翻译气泡分段与表情保留
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Goldora Stable Updates</title><link>https://github.com/cossairtcarmer-eng/goldora-updates</link><description>Goldora Windows stable release feed</description><item><title>Goldora V12.2.34</title><pubDate>Tue, 22 Dec 2026 03:01:18 +0000</pubDate><description>V12.2.34 补全更新说明并汇总近期修复
 
-• 升级 AI 视觉截图翻译指令：要求完整保留所有 Emoji 表情、账号与数字，并按不同聊天气泡（对方消息、我的消息、时间戳、选项卡片）以空行分段，译文与原文逐段一一对应。
+• 补全本次及近期版本（V12.2.30–V12.2.34）的完整更新说明条目，修复点击「更新说明」提示缺失的问题。
 
-• 增强 AI 截图返回结果的段落规范化：即便模型返回单换行，也自动整理为空行分段显示。
+• 包含 V12.2.33 WhatsApp 窄屏/多行草稿误拦截修复（草稿读取器按需重试、窄屏输入框兜底定位、Lexical/DOM 安全回退）。
 
-• 顺带修复本地 OCR 英文后处理中 I do. 偶发粘连为 Ido. 的问题。</description><sparkle:version>12.2.28</sparkle:version><sparkle:releaseNotesLink>https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.28</sparkle:releaseNotesLink><enclosure url="https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.28/Goldora-Setup-V12.2.28-x64.exe" sparkle:version="12.2.28" length="198542160" type="application/octet-stream" /></item></channel></rss>
+• 包含 V12.2.32 发送「已替换/已核对」提示气泡 1 秒自动消失、V12.2.31 紧凑通知弹窗（332×172，移除底部堆叠未读行）及 V12.2.30 客户所在地中文地址双通道检索。</description><sparkle:version>12.2.34</sparkle:version><sparkle:releaseNotesLink>https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.34</sparkle:releaseNotesLink><enclosure url="https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.34/Goldora-Setup-V12.2.34-x64.exe" sparkle:version="12.2.34" length="198549005" type="application/octet-stream" /></item></channel></rss>
