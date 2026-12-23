@@ -1,8 +1,2 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Goldora Stable Updates</title><link>https://github.com/cossairtcarmer-eng/goldora-updates</link><description>Goldora Windows stable release feed</description><item><title>Goldora V12.2.34</title><pubDate>Tue, 22 Dec 2026 03:01:18 +0000</pubDate><description>V12.2.34 补全更新说明并汇总近期修复
-
-• 补全本次及近期版本（V12.2.30–V12.2.34）的完整更新说明条目，修复点击「更新说明」提示缺失的问题。
-
-• 包含 V12.2.33 WhatsApp 窄屏/多行草稿误拦截修复（草稿读取器按需重试、窄屏输入框兜底定位、Lexical/DOM 安全回退）。
-
-• 包含 V12.2.32 发送「已替换/已核对」提示气泡 1 秒自动消失、V12.2.31 紧凑通知弹窗（332×172，移除底部堆叠未读行）及 V12.2.30 客户所在地中文地址双通道检索。</description><sparkle:version>12.2.34</sparkle:version><sparkle:releaseNotesLink>https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.34</sparkle:releaseNotesLink><enclosure url="https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.34/Goldora-Setup-V12.2.34-x64.exe" sparkle:version="12.2.34" length="198549005" type="application/octet-stream" /></item></channel></rss>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Goldora Stable Updates</title><link>https://github.com/cossairtcarmer-eng/goldora-updates</link><description>Goldora Windows stable release feed</description><item><title>Goldora V12.2.44</title><pubDate>Wed, 23 Dec 2026 00:43:34 +0000</pubDate><description>//</description><sparkle:version>12.2.44</sparkle:version><sparkle:releaseNotesLink>https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.44</sparkle:releaseNotesLink><enclosure url="https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.44/Goldora-Setup-V12.2.44-x64.exe" sparkle:version="12.2.44" length="198550744" type="application/octet-stream" /></item></channel></rss>

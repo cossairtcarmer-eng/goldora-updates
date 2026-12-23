@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.2.34",
+  "version": "12.2.44",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.34/Goldora-Setup-V12.2.34-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.2.34-x64.exe",
-  "sha256": "b5474f942d6dedc54873ed5a86e73ac71231c8b5f55202d8716e8d07b0de0dce",
-  "sizeBytes": 198549005,
-  "releaseNotes": "V12.2.34 补全更新说明并汇总近期修复\r\n\r\n• 补全本次及近期版本（V12.2.30–V12.2.34）的完整更新说明条目，修复点击「更新说明」提示缺失的问题。\r\n\r\n• 包含 V12.2.33 WhatsApp 窄屏/多行草稿误拦截修复（草稿读取器按需重试、窄屏输入框兜底定位、Lexical/DOM 安全回退）。\r\n\r\n• 包含 V12.2.32 发送「已替换/已核对」提示气泡 1 秒自动消失、V12.2.31 紧凑通知弹窗（332×172，移除底部堆叠未读行）及 V12.2.30 客户所在地中文地址双通道检索。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.34",
-  "publishedAt": "2026-12-22T03:01:18Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.44/Goldora-Setup-V12.2.44-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.2.44-x64.exe",
+  "sha256": "cfa565e8bfb6658e43c83153f4f8030c836a52da871a5267cb5edb7712c93563",
+  "sizeBytes": 198550744,
+  "releaseNotes": "//",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.44",
+  "publishedAt": "2026-12-23T00:43:34Z"
 }
