@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.2.44",
+  "version": "12.2.51",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.44/Goldora-Setup-V12.2.44-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.2.44-x64.exe",
-  "sha256": "cfa565e8bfb6658e43c83153f4f8030c836a52da871a5267cb5edb7712c93563",
-  "sizeBytes": 198550744,
-  "releaseNotes": "//",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.44",
-  "publishedAt": "2026-12-23T00:43:34Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.51/Goldora-Setup-V12.2.51-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.2.51-x64.exe",
+  "sha256": "b71be97eb3cd42f4aba1dfc5ae38f7742ffeaee1491ddaf891ac6af8c68d8bd4",
+  "sizeBytes": 198570715,
+  "releaseNotes": "v12.2.51 修复安装包版本号同步问题并完整保留 Signal 更新免掉登录修复\r\n\r\n• 同步更新自解压安装程序内置版本号（$version=12.2.51），解决安装解包查找 Goldora-Portable 目录时报“未找到 Goldora.exe”的问题。\r\n\r\n• 完整保留 Signal 独立账号目录固定写入真实 %APPDATA%、覆盖更新前自动抢救旧 Goldora-Cache 登录目录及启动自动迁移机制。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.51",
+  "publishedAt": "2026-12-23T04:29:27Z"
 }
