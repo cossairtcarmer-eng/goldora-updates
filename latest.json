@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.2.59",
+  "version": "12.2.63",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.59/Goldora-Setup-V12.2.59-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.2.59-x64.exe",
-  "sha256": "5f7d88115e97c7c6a8fb02642a3e68aeb8a3399d6fcc73f0e3d1af3366d428d6",
-  "sizeBytes": 198582148,
-  "releaseNotes": "V12.2.59 Google Voice 同步应用新版毛玻璃译文回翻与状态提示\r\n\r\n• Google Voice（及共享 Chrome 翻译界面的平台）全面同步新版深色毛玻璃 + 金紫渐变细边框样式。\r\n\r\n• 译文回翻框移除多余 × 按钮并改为顶部精简标题栏 + 下方全宽译文排版；已替换提示与左对齐紧凑型翻译中胶囊（金色旋转加载图标）同步生效。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.59",
-  "publishedAt": "2026-12-24T00:49:09Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.63/Goldora-Setup-V12.2.63-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.2.63-x64.exe",
+  "sha256": "2e583dda13a040791d243b6421a8f4cedbb62289fdbdc6c57a7a78b99dd368f6",
+  "sizeBytes": 198577360,
+  "releaseNotes": "//",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.63",
+  "publishedAt": "2026-12-24T03:37:48Z"
 }
