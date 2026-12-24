@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.2.63",
+  "version": "12.2.67",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.63/Goldora-Setup-V12.2.63-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.2.63-x64.exe",
-  "sha256": "2e583dda13a040791d243b6421a8f4cedbb62289fdbdc6c57a7a78b99dd368f6",
-  "sizeBytes": 198577360,
-  "releaseNotes": "//",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.63",
-  "publishedAt": "2026-12-24T03:37:48Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.67/Goldora-Setup-V12.2.67-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.2.67-x64.exe",
+  "sha256": "14aaf6a02fee58810277ece1f04db79da07f6ba0d8845b7784594aa3031841c9",
+  "sizeBytes": 198583899,
+  "releaseNotes": "Goldora 工作台 12.2.67\r\nV12.2.67 升级「本次更新」提示弹窗为紫金磨砂玻璃样式。\r\n将「本次更新」提示窗替换为定制紫金暗黑磨砂玻璃弹窗，配金色 G 标识、渐变描边、金色刷新徽章与金属质感「知道了」按钮，支持拖拽、ESC/Enter 快捷关闭与自动适配高度。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.67",
+  "publishedAt": "2026-12-24T17:26:48Z"
 }
