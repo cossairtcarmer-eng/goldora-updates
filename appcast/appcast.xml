@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Goldora Stable Updates</title><link>https://github.com/cossairtcarmer-eng/goldora-updates</link><description>Goldora Windows stable release feed</description><item><title>Goldora V12.2.51</title><pubDate>Wed, 23 Dec 2026 04:29:27 +0000</pubDate><description>v12.2.51 修复安装包版本号同步问题并完整保留 Signal 更新免掉登录修复
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Goldora Stable Updates</title><link>https://github.com/cossairtcarmer-eng/goldora-updates</link><description>Goldora Windows stable release feed</description><item><title>Goldora V12.2.59</title><pubDate>Thu, 24 Dec 2026 00:49:09 +0000</pubDate><description>V12.2.59 Google Voice 同步应用新版毛玻璃译文回翻与状态提示
 
-• 同步更新自解压安装程序内置版本号（$version=12.2.51），解决安装解包查找 Goldora-Portable 目录时报“未找到 Goldora.exe”的问题。
+• Google Voice（及共享 Chrome 翻译界面的平台）全面同步新版深色毛玻璃 + 金紫渐变细边框样式。
 
-• 完整保留 Signal 独立账号目录固定写入真实 %APPDATA%、覆盖更新前自动抢救旧 Goldora-Cache 登录目录及启动自动迁移机制。</description><sparkle:version>12.2.51</sparkle:version><sparkle:releaseNotesLink>https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.51</sparkle:releaseNotesLink><enclosure url="https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.51/Goldora-Setup-V12.2.51-x64.exe" sparkle:version="12.2.51" length="198570715" type="application/octet-stream" /></item></channel></rss>
+• 译文回翻框移除多余 × 按钮并改为顶部精简标题栏 + 下方全宽译文排版；已替换提示与左对齐紧凑型翻译中胶囊（金色旋转加载图标）同步生效。</description><sparkle:version>12.2.59</sparkle:version><sparkle:releaseNotesLink>https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.2.59</sparkle:releaseNotesLink><enclosure url="https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.2.59/Goldora-Setup-V12.2.59-x64.exe" sparkle:version="12.2.59" length="198582148" type="application/octet-stream" /></item></channel></rss>
