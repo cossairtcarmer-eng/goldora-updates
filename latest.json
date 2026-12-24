@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.3.02",
+  "version": "12.3.09",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.3.02/Goldora-Setup-V12.3.02-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.3.02-x64.exe",
-  "sha256": "1049355e2bbba228ebf19cf6795c39dd20e10711482f58314187674fb20a7b85",
-  "sizeBytes": 198867939,
-  "releaseNotes": "//",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.3.02",
-  "publishedAt": "2026-12-24T20:44:01Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.3.09/Goldora-Setup-V12.3.09-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.3.09-x64.exe",
+  "sha256": "13151e68595c4bca6ed9337086f545b87fd7d8ea3f6bf702eaa0ea9ac46cf9f4",
+  "sizeBytes": 202731930,
+  "releaseNotes": "Goldora 工作台 12.3.09\r\n优化截图翻译同行排版合并逻辑：先按文本行纵向中心归组再严格从左到右排序，并放宽同行 Emoji 留白合并阈值，避免同一行文字被拆成独立段落或左右倒序",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.3.09",
+  "publishedAt": "2026-12-24T23:43:48Z"
 }
