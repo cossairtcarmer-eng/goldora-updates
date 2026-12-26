@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.3.09",
+  "version": "12.3.32",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.3.09/Goldora-Setup-V12.3.09-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.3.09-x64.exe",
-  "sha256": "13151e68595c4bca6ed9337086f545b87fd7d8ea3f6bf702eaa0ea9ac46cf9f4",
-  "sizeBytes": 202731930,
-  "releaseNotes": "Goldora 工作台 12.3.09\r\n优化截图翻译同行排版合并逻辑：先按文本行纵向中心归组再严格从左到右排序，并放宽同行 Emoji 留白合并阈值，避免同一行文字被拆成独立段落或左右倒序",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.3.09",
-  "publishedAt": "2026-12-24T23:43:48Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.3.32/Goldora-Setup-V12.3.32-x64.exe",
+  "installerFileName": "Goldora-Setup-V12.3.32-x64.exe",
+  "sha256": "2882da8eef33627e106091493340c6d0c0af7b41ceb3197402fc35fdd1b1d0e3",
+  "sizeBytes": 202765017,
+  "releaseNotes": "Goldora 工作台 12.3.32\r\nV12.3.32 全局关闭按钮居中美化 & 输入改动即时终止翻译\r\n全局排查并重构所有弹窗、吸顶关闭按钮、版本信息窗、截图翻译卡片及顶部标签页的关闭按钮：改用几何居中双线绘制 × 图标，彻底解决字体基线偏移导致的 × 不居中问题，并统一为深色磨砂玻璃 + 悬浮流金高亮质感。\r\n新增输入框改动即时终止发送翻译机制：在发送翻译进行期间，只要删除、修改、剪切、粘贴或触发中文输入法改动输入框文字，立即取消前端状态并同步中止主进程正在进行的网络/AI 翻译请求，不再覆盖已修改的草稿。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.3.32",
+  "publishedAt": "2026-12-26T04:02:08Z"
 }
