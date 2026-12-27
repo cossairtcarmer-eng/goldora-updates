@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "12.3.51",
+  "version": "18.168.810",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V12.3.51/Goldora-Setup-V12.3.51-x64.exe",
-  "installerFileName": "Goldora-Setup-V12.3.51-x64.exe",
-  "sha256": "ffb112d3a0be9f23092a6a409be6befe4174d73bdb1b109765ed83bb15f945e4",
-  "sizeBytes": 202798012,
-  "releaseNotes": "移除标签栏关闭按钮并移至右键菜单「删除标签」\r\n移除顶部账号标签栏每个标签右侧的 × 关闭按钮，释放更多标签标题显示空间并避免误点\r\n在标签右键菜单中提供「删除标签」选项（沿用原有删除确认弹窗，防止误删账号数据）",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V12.3.51",
-  "publishedAt": "2026-12-27T01:08:08Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V18.168.810/Goldora-Setup-V18.168.810-x64.exe",
+  "installerFileName": "Goldora-Setup-V18.168.810-x64.exe",
+  "sha256": "6ab831dd4815dc9587e939ddaa49a2c5173b6e798233ac01cdf98a3c06eab277",
+  "sizeBytes": 187597238,
+  "releaseNotes": "### Goldora V18.168.810 更新内容\r\n- 同步更新使用说明至最新版本，新增左侧关键词实时搜索、命中高亮、目录滚动联动高亮与小标题排版优化。\r\n- 完整支持自定义加载动画（最长 10 秒自由裁剪、全铺工作窗口、隐藏提示字）。\r\n- 全平台（WhatsApp / Facebook / Instagram / Signal）支持 2 秒悬停只读预览未读消息并自动翻译。\r\n- 修复 WhatsApp 无头像联系人识别异常，优化代理连通与延迟测速及独立硬件指纹隔离。",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V18.168.810",
+  "publishedAt": "2026-12-27T17:34:57Z"
 }
