@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "18.168.810",
+  "version": "18.168.823",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V18.168.810/Goldora-Setup-V18.168.810-x64.exe",
-  "installerFileName": "Goldora-Setup-V18.168.810-x64.exe",
-  "sha256": "6ab831dd4815dc9587e939ddaa49a2c5173b6e798233ac01cdf98a3c06eab277",
-  "sizeBytes": 187597238,
-  "releaseNotes": "### Goldora V18.168.810 更新内容\r\n- 同步更新使用说明至最新版本，新增左侧关键词实时搜索、命中高亮、目录滚动联动高亮与小标题排版优化。\r\n- 完整支持自定义加载动画（最长 10 秒自由裁剪、全铺工作窗口、隐藏提示字）。\r\n- 全平台（WhatsApp / Facebook / Instagram / Signal）支持 2 秒悬停只读预览未读消息并自动翻译。\r\n- 修复 WhatsApp 无头像联系人识别异常，优化代理连通与延迟测速及独立硬件指纹隔离。",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V18.168.810",
-  "publishedAt": "2026-12-27T17:34:57Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V18.168.823/Goldora-Setup-V18.168.823-x64.exe",
+  "installerFileName": "Goldora-Setup-V18.168.823-x64.exe",
+  "sha256": "f77a4d82d61426c5741a59f6c618290eee5cf1211e6571ca16dc4b5b427e35c3",
+  "sizeBytes": 183683424,
+  "releaseNotes": "//",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V18.168.823",
+  "publishedAt": "2026-12-28T16:51:05Z"
 }
