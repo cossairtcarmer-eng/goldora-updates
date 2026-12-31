@@ -2,13 +2,13 @@
   "product": "Goldora",
   "channel": "stable",
   "currentBaseline": "10.3.6",
-  "version": "18.168.833",
+  "version": "18.168.841",
   "status": "published",
-  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V18.168.833/Goldora-Setup-V18.168.833-x64.exe",
-  "installerFileName": "Goldora-Setup-V18.168.833-x64.exe",
-  "sha256": "7bb0cac810be51b1c9883c518321c4dd56963f30cb6d2c30172987e71fdac26a",
-  "sizeBytes": 183693323,
-  "releaseNotes": "//",
-  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V18.168.833",
-  "publishedAt": "2026-12-30T15:11:50Z"
+  "installerUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/download/V18.168.841/Goldora-Setup-V18.168.841-x64.exe",
+  "installerFileName": "Goldora-Setup-V18.168.841-x64.exe",
+  "sha256": "185155f079c9a6b0ab48898ad58ef01d3a15591975e4e8275ee8e1ba1204ba83",
+  "sizeBytes": 183640079,
+  "releaseNotes": "加密首版",
+  "releaseNotesUrl": "https://github.com/cossairtcarmer-eng/goldora-updates/releases/tag/V18.168.841",
+  "publishedAt": "2026-12-31T00:07:52Z"
 }
